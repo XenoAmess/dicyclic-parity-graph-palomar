@@ -1,0 +1,740 @@
+version: "v0.4"
+project:
+  name: Subgroup Permutability in Generalized Dicyclic Groups and Parity Limits
+  description: >-
+    Formal results on inversion extensions, counting permuting subgroup pairs,
+    parity recurrences and finite integer inequalities for the separation estimates.
+  authors: [Jin Xu]
+  responsible_maintainers: [Jin Xu]
+  license: MIT
+repository:
+  role: substantive-development
+classification:
+  arxiv: [math.GR]
+  msc2020: [20D60, 20D30, 05A30]
+sources:
+  - title: Subgroup Permutability in Generalized Dicyclic Groups and Parity Limits
+    type: article
+    id: 10.5281/zenodo.25646228
+    location: https://doi.org/10.5281/zenodo.25646228
+    relationship: formalizes
+    authors: [Jin Xu]
+    note: Preprint v1. The formalization is partial.
+status:
+  scope: >-
+    Additional formalization for version v1. The supplement covers the subgroups of a product of two cyclic factors, the two orbits of nonzero squares, graph counts and the examples of Section 3.
+    The independent challenge contains statement placeholders.
+    See the claim index for hypotheses, auxiliary results and limitations.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: [propext, Classical.choice, Quot.sound]
+automation:
+  methods:
+    - method: agent
+      models: [GPT-6]
+      framework: OpenAI Codex
+      tool_setup: >-
+        OpenAI Codex assisted extensively in mathematical arguments, writing,
+        proof development, code, tests and statement extraction. Lean 4.37.1
+        with Std is used throughout.
+  notes: Jin Xu directed and checked the work and participated in the Lean formalization.
+fidelity:
+  divergences: >-
+    Finite sums and conditional recurrence identities have the hypotheses
+    shown in their respective statements. The analytic passage to the
+    probability limits, classification details and experimental execution
+    history are outside this snapshot's verified scope.
+review:
+  status: agent-reviewed
+  notes: Internal review. No external peer review is claimed.
+alignment:
+  namespace: Dicyclic
+  statements:
+    - source: "Groups / Dicyclic.Inversion.Base.minus"
+      lean: Dicyclic.Inversion.Base.minus
+      module: Solution
+      status: proved
+    - source: "Groups / Dicyclic.Inversion.inner_sub"
+      lean: Dicyclic.Inversion.inner_sub
+      module: Solution
+      status: proved
+    - source: "Groups / Dicyclic.Inversion.squareSpan_base"
+      lean: Dicyclic.Inversion.squareSpan_base
+      module: Solution
+      status: proved
+    - source: "Groups / Dicyclic.Inversion.Projection.map_zero"
+      lean: Dicyclic.Inversion.Projection.map_zero
+      module: Solution
+      status: proved
+    - source: "Groups / Dicyclic.Inversion.Projection.map_neg"
+      lean: Dicyclic.Inversion.Projection.map_neg
+      module: Solution
+      status: proved
+    - source: "Groups / Dicyclic.Inversion.Projection.pre_base"
+      lean: Dicyclic.Inversion.Projection.pre_base
+      module: Solution
+      status: proved
+    - source: "Groups / Dicyclic.Inversion.Projection.image_base"
+      lean: Dicyclic.Inversion.Projection.image_base
+      module: Solution
+      status: proved
+    - source: "Groups / Dicyclic.Inversion.Projection.label_eq_iff"
+      lean: Dicyclic.Inversion.Projection.label_eq_iff
+      module: Solution
+      status: proved
+    - source: "Groups / Dicyclic.Inversion.Base.int_mem"
+      lean: Dicyclic.Inversion.Base.int_mem
+      module: Solution
+      status: proved
+    - source: "Groups / Dicyclic.Inversion.Base.coset_eq_iff"
+      lean: Dicyclic.Inversion.Base.coset_eq_iff
+      module: Solution
+      status: proved
+    - source: "Groups / Dicyclic.Inversion.Base.join"
+      lean: Dicyclic.Inversion.Base.join
+      module: Solution
+      status: proved
+    - source: "Groups / Dicyclic.Inversion.Base.left_in"
+      lean: Dicyclic.Inversion.Base.left_in
+      module: Solution
+      status: proved
+    - source: "Groups / Dicyclic.Inversion.Base.right_in"
+      lean: Dicyclic.Inversion.Base.right_in
+      module: Solution
+      status: proved
+    - source: "Groups / Dicyclic.Inversion.Base.join_le_iff"
+      lean: Dicyclic.Inversion.Base.join_le_iff
+      module: Solution
+      status: proved
+    - source: "Groups / Dicyclic.Inversion.Base.project_add"
+      lean: Dicyclic.Inversion.Base.project_add
+      module: Solution
+      status: proved
+    - source: "Groups / Dicyclic.Inversion.Base.project_onto"
+      lean: Dicyclic.Inversion.Base.project_onto
+      module: Solution
+      status: proved
+    - source: "Groups / Dicyclic.Inversion.Projection.extLabel_injective"
+      lean: Dicyclic.Inversion.Projection.extLabel_injective
+      module: Solution
+      status: proved
+    - source: "Groups / Dicyclic.Inversion.Projection.extLabel_permutes_iff"
+      lean: Dicyclic.Inversion.Projection.extLabel_permutes_iff
+      module: Solution
+      status: proved
+    - source: "Groups / Dicyclic.Inversion.Lattice.up"
+      lean: Dicyclic.Inversion.Lattice.up
+      module: Solution
+      status: proved
+    - source: "Groups / Dicyclic.Inversion.Lattice.Presentation.related_range"
+      lean: Dicyclic.Inversion.Lattice.Presentation.related_range
+      module: Solution
+      status: proved
+    - source: "Groups / Dicyclic.Inversion.Lattice.Presentation.down"
+      lean: Dicyclic.Inversion.Lattice.Presentation.down
+      module: Solution
+      status: proved
+    - source: "Groups / Dicyclic.Inversion.Lattice.inner_cyclic_iff"
+      lean: Dicyclic.Inversion.Lattice.inner_cyclic_iff
+      module: Solution
+      status: proved
+    - source: "GroupTypes / Dicyclic.Types.prune"
+      lean: Dicyclic.Types.prune
+      module: Solution
+      status: proved
+    - source: "GroupTypes / Dicyclic.Types.masks_cover"
+      lean: Dicyclic.Types.masks_cover
+      module: Solution
+      status: proved
+    - source: "GroupTypes / Dicyclic.Types.positive"
+      lean: Dicyclic.Types.positive
+      module: Solution
+      status: proved
+    - source: "GroupTypes / Dicyclic.Types.Hom.zero"
+      lean: Dicyclic.Types.Hom.zero
+      module: Solution
+      status: proved
+    - source: "GroupTypes / Dicyclic.Types.Hom.neg"
+      lean: Dicyclic.Types.Hom.neg
+      module: Solution
+      status: proved
+    - source: "GroupTypes / Dicyclic.Types.Hom.image_le"
+      lean: Dicyclic.Types.Hom.image_le
+      module: Solution
+      status: proved
+    - source: "GroupTypes / Dicyclic.Types.Iso.order_eq"
+      lean: Dicyclic.Types.Iso.order_eq
+      module: Solution
+      status: proved
+    - source: "GroupTypes / Dicyclic.Types.order_strict"
+      lean: Dicyclic.Types.order_strict
+      module: Solution
+      status: proved
+    - source: "GroupTypes / Dicyclic.Types.rep_tag"
+      lean: Dicyclic.Types.rep_tag
+      module: Solution
+      status: proved
+    - source: "GroupTypes / Dicyclic.Types.order_tag"
+      lean: Dicyclic.Types.order_tag
+      module: Solution
+      status: proved
+    - source: "GroupTypes / Dicyclic.Types.index_tag"
+      lean: Dicyclic.Types.index_tag
+      module: Solution
+      status: proved
+    - source: "GroupTypes / Dicyclic.Types.below_iff"
+      lean: Dicyclic.Types.below_iff
+      module: Solution
+      status: proved
+    - source: "GroupTypes / Dicyclic.Types.index_divides"
+      lean: Dicyclic.Types.index_divides
+      module: Solution
+      status: proved
+    - source: "GroupTypes / Dicyclic.Types.homogeneous"
+      lean: Dicyclic.Types.homogeneous
+      module: Solution
+      status: proved
+    - source: "GroupTypes / Dicyclic.Types.finite_add"
+      lean: Dicyclic.Types.finite_add
+      module: Solution
+      status: proved
+    - source: "GroupTypes / Dicyclic.Types.half_val"
+      lean: Dicyclic.Types.half_val
+      module: Solution
+      status: proved
+    - source: "GroupTypes / Dicyclic.Types.scalar_half"
+      lean: Dicyclic.Types.scalar_half
+      module: Solution
+      status: proved
+    - source: "GroupTypes / Dicyclic.Types.shear_add"
+      lean: Dicyclic.Types.shear_add
+      module: Solution
+      status: proved
+    - source: "GroupTypes / Dicyclic.Types.halve_zero"
+      lean: Dicyclic.Types.halve_zero
+      module: Solution
+      status: proved
+    - source: "GroupTypes / Dicyclic.Types.halve_add"
+      lean: Dicyclic.Types.halve_add
+      module: Solution
+      status: proved
+    - source: "GroupTypes / Dicyclic.Types.halve_onto"
+      lean: Dicyclic.Types.halve_onto
+      module: Solution
+      status: proved
+    - source: "GroupTypes / Dicyclic.Types.shortest_root"
+      lean: Dicyclic.Types.shortest_root
+      module: Solution
+      status: proved
+    - source: "GroupTypes / Dicyclic.Types.TwoFactors.bit"
+      lean: Dicyclic.Types.TwoFactors.bit
+      module: Solution
+      status: proved
+    - source: "GroupTypes / Dicyclic.Types.TwoFactors.toggle_iso"
+      lean: Dicyclic.Types.TwoFactors.toggle_iso
+      module: Solution
+      status: proved
+    - source: "OrderTypes / Dicyclic.OrderTypes.has_order"
+      lean: Dicyclic.OrderTypes.has_order
+      module: Solution
+      status: proved
+    - source: "OrderTypes / Dicyclic.OrderTypes.IsOrd.cyclic"
+      lean: Dicyclic.OrderTypes.IsOrd.cyclic
+      module: Solution
+      status: proved
+    - source: "Branch / Dicyclic.Branch.first"
+      lean: Dicyclic.Branch.first
+      module: Solution
+      status: proved
+    - source: "Branch / Dicyclic.Branch.last"
+      lean: Dicyclic.Branch.last
+      module: Solution
+      status: proved
+    - source: "CyclicGraph / Dicyclic.Graph.weight_eq"
+      lean: Dicyclic.Graph.weight_eq
+      module: Solution
+      status: proved
+    - source: "CyclicGraph / Dicyclic.Graph.sum_ext"
+      lean: Dicyclic.Graph.sum_ext
+      module: Solution
+      status: proved
+    - source: "CyclicGraph / Dicyclic.Graph.sum_success"
+      lean: Dicyclic.Graph.sum_success
+      module: Solution
+      status: proved
+    - source: "CyclicGraph / Dicyclic.Graph.doubles"
+      lean: Dicyclic.Graph.doubles
+      module: Solution
+      status: proved
+    - source: "CyclicGraph / Dicyclic.Graph.quotient_success"
+      lean: Dicyclic.Graph.quotient_success
+      module: Solution
+      status: proved
+    - source: "CyclicGraph / Dicyclic.Graph.order_double"
+      lean: Dicyclic.Graph.order_double
+      module: Solution
+      status: proved
+    - source: "CyclicGraph / Dicyclic.Graph.full_weight"
+      lean: Dicyclic.Graph.full_weight
+      module: Solution
+      status: proved
+    - source: "CyclicGraph / Dicyclic.Graph.gcd_smul"
+      lean: Dicyclic.Graph.gcd_smul
+      module: Solution
+      status: proved
+    - source: "CyclicGraph / Dicyclic.Graph.gen_order"
+      lean: Dicyclic.Graph.gen_order
+      module: Solution
+      status: proved
+    - source: "CyclicGraph / Dicyclic.Graph.line_test"
+      lean: Dicyclic.Graph.line_test
+      module: Solution
+      status: proved
+    - source: "CyclicGraph / Dicyclic.Graph.line_iff"
+      lean: Dicyclic.Graph.line_iff
+      module: Solution
+      status: proved
+    - source: "CyclicGraph / Dicyclic.Graph.line_class"
+      lean: Dicyclic.Graph.line_class
+      module: Solution
+      status: proved
+    - source: "CyclicGraph / Dicyclic.Graph.line_inj"
+      lean: Dicyclic.Graph.line_inj
+      module: Solution
+      status: proved
+    - source: "CyclicGraph / Dicyclic.Graph.line_order"
+      lean: Dicyclic.Graph.line_order
+      module: Solution
+      status: proved
+    - source: "CyclicGraph / Dicyclic.Graph.line_weight"
+      lean: Dicyclic.Graph.line_weight
+      module: Solution
+      status: proved
+    - source: "CyclicGraph / Dicyclic.Graph.line_join"
+      lean: Dicyclic.Graph.line_join
+      module: Solution
+      status: proved
+    - source: "CyclicGraph / Dicyclic.Graph.line_good"
+      lean: Dicyclic.Graph.line_good
+      module: Solution
+      status: proved
+    - source: "CyclicGraph / Dicyclic.Graph.proj_full"
+      lean: Dicyclic.Graph.proj_full
+      module: Solution
+      status: proved
+    - source: "CyclicGraph / Dicyclic.Graph.proj_graph"
+      lean: Dicyclic.Graph.proj_graph
+      module: Solution
+      status: proved
+    - source: "CyclicGraph / Dicyclic.Graph.proj_join"
+      lean: Dicyclic.Graph.proj_join
+      module: Solution
+      status: proved
+    - source: "CyclicGraph / Dicyclic.Graph.bit_all"
+      lean: Dicyclic.Graph.bit_all
+      module: Solution
+      status: proved
+    - source: "CyclicGraph / Dicyclic.Graph.no_bit"
+      lean: Dicyclic.Graph.no_bit
+      module: Solution
+      status: proved
+    - source: "CyclicGraph / Dicyclic.Graph.line_gen_ord"
+      lean: Dicyclic.Graph.line_gen_ord
+      module: Solution
+      status: proved
+    - source: "CyclicGraph / Dicyclic.Graph.graph_ord"
+      lean: Dicyclic.Graph.graph_ord
+      module: Solution
+      status: proved
+    - source: "CyclicGraph / Dicyclic.Graph.graph_no_bit"
+      lean: Dicyclic.Graph.graph_no_bit
+      module: Solution
+      status: proved
+    - source: "CyclicGraph / Dicyclic.Graph.subgroup_cases"
+      lean: Dicyclic.Graph.subgroup_cases
+      module: Solution
+      status: proved
+    - source: "CyclicGraph / Dicyclic.Graph.axis_smul"
+      lean: Dicyclic.Graph.axis_smul
+      module: Solution
+      status: proved
+    - source: "CyclicGraph / Dicyclic.Graph.all_doubles"
+      lean: Dicyclic.Graph.all_doubles
+      module: Solution
+      status: proved
+    - source: "CyclicGraph / Dicyclic.Graph.grid_card"
+      lean: Dicyclic.Graph.grid_card
+      module: Solution
+      status: proved
+    - source: "CyclicGraph / Dicyclic.Graph.full_index"
+      lean: Dicyclic.Graph.full_index
+      module: Solution
+      status: proved
+    - source: "CyclicGraph / Dicyclic.Graph.graph_index"
+      lean: Dicyclic.Graph.graph_index
+      module: Solution
+      status: proved
+    - source: "CyclicGraph / Dicyclic.Graph.lift_graph"
+      lean: Dicyclic.Graph.lift_graph
+      module: Solution
+      status: proved
+    - source: "CyclicGraph / Dicyclic.Graph.tilted_iff"
+      lean: Dicyclic.Graph.tilted_iff
+      module: Solution
+      status: proved
+    - source: "CyclicGraph / Dicyclic.Graph.tilted_test"
+      lean: Dicyclic.Graph.tilted_test
+      module: Solution
+      status: proved
+    - source: "CyclicGraph / Dicyclic.Graph.flat_test"
+      lean: Dicyclic.Graph.flat_test
+      module: Solution
+      status: proved
+    - source: "CyclicGraph / Dicyclic.Graph.full_test"
+      lean: Dicyclic.Graph.full_test
+      module: Solution
+      status: proved
+    - source: "CyclicGraph / Dicyclic.Graph.tilted_missing"
+      lean: Dicyclic.Graph.tilted_missing
+      module: Solution
+      status: proved
+    - source: "CyclicGraph / Dicyclic.Graph.grid_success"
+      lean: Dicyclic.Graph.grid_success
+      module: Solution
+      status: proved
+    - source: "CyclicGraph / Dicyclic.Graph.under_tilt"
+      lean: Dicyclic.Graph.under_tilt
+      module: Solution
+      status: proved
+    - source: "CyclicGraph / Dicyclic.Graph.child"
+      lean: Dicyclic.Graph.child
+      module: Solution
+      status: proved
+    - source: "CyclicGraph / Dicyclic.Graph.row_total"
+      lean: Dicyclic.Graph.row_total
+      module: Solution
+      status: proved
+    - source: "CyclicGraph / Dicyclic.Graph.row_weight"
+      lean: Dicyclic.Graph.row_weight
+      module: Solution
+      status: proved
+    - source: "CyclicGraph / Dicyclic.Graph.row_congr"
+      lean: Dicyclic.Graph.row_congr
+      module: Solution
+      status: proved
+    - source: "CyclicGraph / Dicyclic.Graph.row_scale"
+      lean: Dicyclic.Graph.row_scale
+      module: Solution
+      status: proved
+    - source: "CyclicGraph / Dicyclic.Graph.row_plus"
+      lean: Dicyclic.Graph.row_plus
+      module: Solution
+      status: proved
+    - source: "CyclicGraph / Dicyclic.Graph.row_unique"
+      lean: Dicyclic.Graph.row_unique
+      module: Solution
+      status: proved
+    - source: "CyclicGraph / Dicyclic.Graph.tilt_pair"
+      lean: Dicyclic.Graph.tilt_pair
+      module: Solution
+      status: proved
+    - source: "CyclicGraph / Dicyclic.Graph.pair_term"
+      lean: Dicyclic.Graph.pair_term
+      module: Solution
+      status: proved
+    - source: "CyclicGraph / Dicyclic.Graph.row_pair"
+      lean: Dicyclic.Graph.row_pair
+      module: Solution
+      status: proved
+    - source: "CyclicGraph / Dicyclic.Graph.mem_divisors"
+      lean: Dicyclic.Graph.mem_divisors
+      module: Solution
+      status: proved
+    - source: "CyclicGraph / Dicyclic.Graph.divsum_congr"
+      lean: Dicyclic.Graph.divsum_congr
+      module: Solution
+      status: proved
+    - source: "CyclicGraph / Dicyclic.Graph.divisor_sum"
+      lean: Dicyclic.Graph.divisor_sum
+      module: Solution
+      status: proved
+    - source: "CyclicGraph / Dicyclic.Graph.grid_sum"
+      lean: Dicyclic.Graph.grid_sum
+      module: Solution
+      status: proved
+    - source: "CyclicGraph / Dicyclic.Graph.grid_ext"
+      lean: Dicyclic.Graph.grid_ext
+      module: Solution
+      status: proved
+    - source: "CyclicGraph / Dicyclic.Graph.grid_success_sum"
+      lean: Dicyclic.Graph.grid_success_sum
+      module: Solution
+      status: proved
+    - source: "CyclicGraph / Dicyclic.Graph.line_ext"
+      lean: Dicyclic.Graph.line_ext
+      module: Solution
+      status: proved
+    - source: "CyclicGraph / Dicyclic.Graph.line_success_sum"
+      lean: Dicyclic.Graph.line_success_sum
+      module: Solution
+      status: proved
+    - source: "CyclicGraph / Dicyclic.Graph.restrict_card"
+      lean: Dicyclic.Graph.restrict_card
+      module: Solution
+      status: proved
+    - source: "CyclicGraph / Dicyclic.Graph.graph_cyclic"
+      lean: Dicyclic.Graph.graph_cyclic
+      module: Solution
+      status: proved
+    - source: "CyclicGraph / Dicyclic.Graph.full_size"
+      lean: Dicyclic.Graph.full_size
+      module: Solution
+      status: proved
+    - source: "CyclicGraph / Dicyclic.Graph.full_cyclic"
+      lean: Dicyclic.Graph.full_cyclic
+      module: Solution
+      status: proved
+    - source: "CyclicGraph / Dicyclic.Graph.grid_internal"
+      lean: Dicyclic.Graph.grid_internal
+      module: Solution
+      status: proved
+    - source: "CyclicGraph / Dicyclic.Graph.grid_cyclic"
+      lean: Dicyclic.Graph.grid_cyclic
+      module: Solution
+      status: proved
+    - source: "CyclicGraph / Dicyclic.Graph.line_torsion"
+      lean: Dicyclic.Graph.line_torsion
+      module: Solution
+      status: proved
+    - source: "CyclicGraph / Dicyclic.Graph.grid_torsion"
+      lean: Dicyclic.Graph.grid_torsion
+      module: Solution
+      status: proved
+    - source: "CyclicGraph / Dicyclic.Graph.actual_eq"
+      lean: Dicyclic.Graph.actual_eq
+      module: Solution
+      status: proved
+    - source: "CyclicGraph / Dicyclic.Graph.long_tally"
+      lean: Dicyclic.Graph.long_tally
+      module: Solution
+      status: proved
+    - source: "CyclicGraph / Dicyclic.Graph.short_tally"
+      lean: Dicyclic.Graph.short_tally
+      module: Solution
+      status: proved
+    - source: "CyclicGraph / Dicyclic.Graph.twelve_long"
+      lean: Dicyclic.Graph.twelve_long
+      module: Solution
+      status: proved
+    - source: "CyclicGraph / Dicyclic.Graph.twelve_short"
+      lean: Dicyclic.Graph.twelve_short
+      module: Solution
+      status: proved
+    - source: "CyclicGraph / Dicyclic.Graph.twenty_four_long"
+      lean: Dicyclic.Graph.twenty_four_long
+      module: Solution
+      status: proved
+    - source: "CyclicGraph / Dicyclic.Graph.twenty_four_short"
+      lean: Dicyclic.Graph.twenty_four_short
+      module: Solution
+      status: proved
+    - source: "CyclicGraph / Dicyclic.Graph.div_nodup"
+      lean: Dicyclic.Graph.div_nodup
+      module: Solution
+      status: proved
+    - source: "CyclicGraph / Dicyclic.Graph.div_odd"
+      lean: Dicyclic.Graph.div_odd
+      module: Solution
+      status: proved
+    - source: "CyclicGraph / Dicyclic.Graph.positive_odd"
+      lean: Dicyclic.Graph.positive_odd
+      module: Solution
+      status: proved
+    - source: "CyclicGraph / Dicyclic.Graph.double_list"
+      lean: Dicyclic.Graph.double_list
+      module: Solution
+      status: proved
+    - source: "CyclicGraph / Dicyclic.Graph.div_double"
+      lean: Dicyclic.Graph.div_double
+      module: Solution
+      status: proved
+    - source: "CyclicGraph / Dicyclic.Graph.int_sum"
+      lean: Dicyclic.Graph.int_sum
+      module: Solution
+      status: proved
+    - source: "CyclicGraph / Dicyclic.Graph.isum_congr"
+      lean: Dicyclic.Graph.isum_congr
+      module: Solution
+      status: proved
+    - source: "CyclicGraph / Dicyclic.Graph.isum_add"
+      lean: Dicyclic.Graph.isum_add
+      module: Solution
+      status: proved
+    - source: "CyclicGraph / Dicyclic.Graph.isum_scale"
+      lean: Dicyclic.Graph.isum_scale
+      module: Solution
+      status: proved
+    - source: "CyclicGraph / Dicyclic.Graph.interval_congr"
+      lean: Dicyclic.Graph.interval_congr
+      module: Solution
+      status: proved
+    - source: "CyclicGraph / Dicyclic.Graph.interval_add"
+      lean: Dicyclic.Graph.interval_add
+      module: Solution
+      status: proved
+    - source: "CyclicGraph / Dicyclic.Graph.interval_scale"
+      lean: Dicyclic.Graph.interval_scale
+      module: Solution
+      status: proved
+    - source: "CyclicGraph / Dicyclic.Graph.interval_right"
+      lean: Dicyclic.Graph.interval_right
+      module: Solution
+      status: proved
+    - source: "CyclicGraph / Dicyclic.Graph.isum_interval"
+      lean: Dicyclic.Graph.isum_interval
+      module: Solution
+      status: proved
+    - source: "CyclicGraph / Dicyclic.Graph.div_split_from"
+      lean: Dicyclic.Graph.div_split_from
+      module: Solution
+      status: proved
+    - source: "CyclicGraph / Dicyclic.Graph.div_split"
+      lean: Dicyclic.Graph.div_split
+      module: Solution
+      status: proved
+    - source: "CyclicGraph / Dicyclic.Graph.more_two"
+      lean: Dicyclic.Graph.more_two
+      module: Solution
+      status: proved
+    - source: "CyclicGraph / Dicyclic.Graph.W_split"
+      lean: Dicyclic.Graph.W_split
+      module: Solution
+      status: proved
+    - source: "CyclicGraph / Dicyclic.Graph.W_int"
+      lean: Dicyclic.Graph.W_int
+      module: Solution
+      status: proved
+    - source: "CyclicGraph / Dicyclic.Graph.W_factor"
+      lean: Dicyclic.Graph.W_factor
+      module: Solution
+      status: proved
+    - source: "CyclicGraph / Dicyclic.Graph.sum_weights"
+      lean: Dicyclic.Graph.sum_weights
+      module: Solution
+      status: proved
+    - source: "CyclicGraph / Dicyclic.Graph.gcd_split"
+      lean: Dicyclic.Graph.gcd_split
+      module: Solution
+      status: proved
+    - source: "CyclicGraph / Dicyclic.Graph.has_two"
+      lean: Dicyclic.Graph.has_two
+      module: Solution
+      status: proved
+    - source: "CyclicGraph / Dicyclic.Graph.qden_split"
+      lean: Dicyclic.Graph.qden_split
+      module: Solution
+      status: proved
+    - source: "CyclicGraph / Dicyclic.Graph.factor_identity"
+      lean: Dicyclic.Graph.factor_identity
+      module: Solution
+      status: proved
+    - source: "CyclicGraph / Dicyclic.Graph.F_symm"
+      lean: Dicyclic.Graph.F_symm
+      module: Solution
+      status: proved
+    - source: "CyclicGraph / Dicyclic.Graph.F_ordered"
+      lean: Dicyclic.Graph.F_ordered
+      module: Solution
+      status: proved
+    - source: "CyclicGraph / Dicyclic.Graph.F_factor"
+      lean: Dicyclic.Graph.F_factor
+      module: Solution
+      status: proved
+    - source: "CyclicGraph / Dicyclic.Graph.odd_pair_sum"
+      lean: Dicyclic.Graph.odd_pair_sum
+      module: Solution
+      status: proved
+    - source: "CyclicGraph / Dicyclic.Graph.sum_pairs"
+      lean: Dicyclic.Graph.sum_pairs
+      module: Solution
+      status: proved
+    - source: "CyclicGraph / Dicyclic.Graph.by_minimum"
+      lean: Dicyclic.Graph.by_minimum
+      module: Solution
+      status: proved
+    - source: "CyclicGraph / Dicyclic.Graph.level_rows"
+      lean: Dicyclic.Graph.level_rows
+      module: Solution
+      status: proved
+    - source: "CyclicGraph / Dicyclic.Graph.interval_sub"
+      lean: Dicyclic.Graph.interval_sub
+      module: Solution
+      status: proved
+    - source: "CyclicGraph / Dicyclic.Graph.power_tail"
+      lean: Dicyclic.Graph.power_tail
+      module: Solution
+      status: proved
+    - source: "CyclicGraph / Dicyclic.Graph.S_step"
+      lean: Dicyclic.Graph.S_step
+      module: Solution
+      status: proved
+    - source: "CyclicGraph / Dicyclic.Graph.term_base"
+      lean: Dicyclic.Graph.term_base
+      module: Solution
+      status: proved
+    - source: "CyclicGraph / Dicyclic.Graph.loss_formula"
+      lean: Dicyclic.Graph.loss_formula
+      module: Solution
+      status: proved
+    - source: "CyclicGraph / Dicyclic.Graph.level_row"
+      lean: Dicyclic.Graph.level_row
+      module: Solution
+      status: proved
+    - source: "CyclicGraph / Dicyclic.Graph.lost_sum"
+      lean: Dicyclic.Graph.lost_sum
+      module: Solution
+      status: proved
+    - source: "CyclicGraph / Dicyclic.Graph.level_sum_closed"
+      lean: Dicyclic.Graph.level_sum_closed
+      module: Solution
+      status: proved
+    - source: "CyclicGraph / Dicyclic.Graph.divisor_ratio"
+      lean: Dicyclic.Graph.divisor_ratio
+      module: Solution
+      status: proved
+    - source: "CyclicGraph / Dicyclic.Graph.degrees"
+      lean: Dicyclic.Graph.degrees
+      module: Solution
+      status: proved
+    - source: "CyclicGraph / Dicyclic.Graph.inputs"
+      lean: Dicyclic.Graph.inputs
+      module: Solution
+      status: proved
+    - source: "CyclicGraph / Dicyclic.Graph.long_branch"
+      lean: Dicyclic.Graph.long_branch
+      module: Solution
+      status: proved
+    - source: "CyclicGraph / Dicyclic.Graph.add_iso_of_inj"
+      lean: Dicyclic.Graph.add_iso_of_inj
+      module: Solution
+      status: proved
+    - source: "CyclicGraph / Dicyclic.Graph.add_iso_cyc"
+      lean: Dicyclic.Graph.add_iso_cyc
+      module: Solution
+      status: proved
+    - source: "CyclicGraph / Dicyclic.Graph.quotient_full"
+      lean: Dicyclic.Graph.quotient_full
+      module: Solution
+      status: proved
+    - source: "CyclicGraph / Dicyclic.Graph.quotient_tilt"
+      lean: Dicyclic.Graph.quotient_tilt
+      module: Solution
+      status: proved
+    - source: "CyclicGraph / Dicyclic.Graph.quotient_flat"
+      lean: Dicyclic.Graph.quotient_flat
+      module: Solution
+      status: proved
+    - source: "CyclicGraph / Dicyclic.Graph.twelve_failure"
+      lean: Dicyclic.Graph.twelve_failure
+      module: Solution
+      status: proved
